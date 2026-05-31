@@ -16,7 +16,7 @@ https://rubyinstaller.org/downloads/
 
 - In the cloned directory run 'ruby bin/setup'. This should install requirements, setup the database, and spin up a local server. (After setting up once, you should be able to just run ruby bin/rails server to spin up again.)
 
-- Open a browser and go to 'https://localhost:3000'
+- Open a browser and go to 'http://localhost:3000/scouting_reports'
 
 ## Where I would take the project:
 
